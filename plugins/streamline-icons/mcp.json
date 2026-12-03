@@ -3,7 +3,14 @@
   "mcpServers": {
     "streamline": {
       "type": "streamable-http",
-      "url": "https://public-api.streamlinehq.com/mcp"
+      "url": "https://public-api.streamlinehq.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "mixed"
+          }
+        }
+      }
     }
   }
 }
