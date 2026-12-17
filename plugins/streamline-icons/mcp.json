@@ -7,7 +7,17 @@
       "extensions": {
         "com.openai": {
           "auth": {
-            "type": "mixed"
+            "type": "mixed",
+            "authorizationUrl": "https://public-api.streamlinehq.com/oauth/authorize",
+            "tokenUrl": "https://public-api.streamlinehq.com/oauth/token",
+            "registrationUrl": "https://public-api.streamlinehq.com/oauth/register",
+            "authorizationServerBase": "https://public-api.streamlinehq.com",
+            "resource": "https://public-api.streamlinehq.com/mcp",
+            "baseScopes": [],
+            "oidcEnabled": false,
+            "client": {
+              "mode": "dcr"
+            }
           }
         }
       }
