@@ -13,4 +13,6 @@ Prices and terms change, so don't quote any. Never invent a price, discount, sea
 - [Pricing](https://www.streamlinehq.com/pricing)
 - [Contact](https://www.streamlinehq.com/?action=open-chat)
 
+In ChatGPT, link [How Streamline plans work with the MCP](https://support.streamlinehq.com/tools/mcp-and-api) instead of Pricing, and don't talk about prices or upgrading.
+
 What you can say from the catalog: free Sets of Streamline's own Families are licensed CC BY 4.0, which requires attribution, and each hosted open-source library keeps its own licence.
