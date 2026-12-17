@@ -22,10 +22,10 @@ Words: a **Family** is a style, such as Core, Flex or Lucide. A **Set** is one v
 
 ### 1. Start with the user's plan
 
-Call `get_user_context` first, and follow its `llmInstructions`: where they differ from this skill, they win. It tells you whether the user is on the free plan, which decides what you can offer them:
+Call `get_user_context` first. It tells you whether the user is on the free plan, which decides what you can offer them:
 
 - On the free plan, signed in or not, recommend freely across the catalog, but say which Sets are premium and name the Family's free Set when it has one, such as Core Line - Free or Flex Line - Free.
-- A visitor who is not signed in can still ask for a premium download: call the download tool anyway, unless `llmInstructions` say not to. Their client asks them to sign in. If the download still can't be completed, say the asset isn't included in their current plan and offer the closest free one. Link [Pricing](https://www.streamlinehq.com/pricing) only when the user asks about plans.
+- A visitor who is not signed in can still ask for a premium download: call the download tool anyway. Their client asks them to sign in. If the download still can't be completed, say the asset isn't included in their current plan and offer the closest free one. Link [Pricing](https://www.streamlinehq.com/pricing) only when the user asks about plans. In ChatGPT, link [How Streamline plans work with the MCP](https://support.streamlinehq.com/tools/mcp-and-api) instead, never Pricing.
 - Never ask for an API key, password or token in the chat.
 
 ### 2. Show what the tools return
@@ -101,7 +101,7 @@ Before answering about prices, plans, licences, commercial use or free and open-
 
 **Example:** "Which icon should Snooze use in a reminders app?" Search `snooze` and the action it could be confused with, such as mute, in one Set. Recommend one icon by name and say how its silhouette differs.
 
-**Example:** "Can I use the free icons in a client project?" Read `references/pricing-licensing.md` and answer from it, linking Pricing for current terms.
+**Example:** "Can I use the free icons in a client project?" Read `references/pricing-licensing.md` and answer from it, linking Pricing for current terms (the help center page in ChatGPT).
 
 ## Limitations
 
